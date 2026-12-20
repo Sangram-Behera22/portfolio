@@ -1,0 +1,31 @@
+<div class="page-scroll">
+  <div class="page-shell">
+    <header class="page-heading">
+      <span class="eyebrow">// experience</span>
+      <h1 class="page-title">Career progression</h1>
+      <p class="page-intro">
+        {{ profile.experience }} of building backend services, APIs, and full-stack web applications.
+      </p>
+    </header>
+
+    <section class="timeline" aria-label="Work experience">
+      @for (item of experience; track item.role) {
+        <article class="content-card experience-card">
+          <div class="experience-heading">
+            <div>
+              <h2>{{ item.role }}</h2>
+              <p class="company-name">{{ item.company }}</p>
+            </div>
+            <span class="period-tag">{{ item.period }}</span>
+          </div>
+          <ul class="detail-list">
+            @for (point of item.points; track point) {
+              <li>{{ point }}</li>
+            }
+          </ul>
+        </article>
+      }
+    </section>
+
+  </div>
+</div>

@@ -1,0 +1,72 @@
+<div class="page-scroll home-page">
+  <div class="home-layout">
+    <section class="hero-copy">
+      <span class="eyebrow">// Software Developer</span>
+      <h1 class="hero-title">
+        Sangram<br />
+        <span>Behera</span>
+      </h1>
+      <h2 class="hero-lead">Building scalable web applications, APIs, and cloud systems.</h2>
+      <p class="hero-description">
+        Full Stack Developer with over 4 years of experience building scalable web applications and
+        RESTful APIs. My core stack includes Node.js, TypeScript, Angular, databases, and AWS.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button button-primary" routerLink="/projects">
+          Explore projects <span aria-hidden="true">↗</span>
+        </a>
+        <a class="button button-ghost" routerLink="/contact">Get in touch</a>
+      </div>
+
+      <div class="highlight-grid">
+        @for (item of highlights; track item.label) {
+          <div class="highlight-card">
+            <span class="highlight-icon">{{ item.icon }}</span>
+            <span>{{ item.label }}</span>
+          </div>
+        }
+      </div>
+    </section>
+
+    <section class="terminal-wrap" aria-label="Developer profile">
+      <div class="terminal-card">
+        <div class="terminal-top">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <span>sangram@dev — profile</span>
+          <span class="terminal-online"><i></i> online</span>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-command"><b>➜</b> <em>~</em> whoami</div>
+          <p>{{ profile.name.toLowerCase().replace(' ', '-') }} · {{ profile.role }}</p>
+
+          <div class="terminal-command"><b>➜</b> <em>~</em> experience --years</div>
+          <p>{{ profile.experience }} · SAIntellect Solutions</p>
+
+          <div class="terminal-command"><b>➜</b> <em>~</em> cat stack.json</div>
+          <pre>{{ '{' }}
+  "backend": ["Node.js", "Express", "TypeScript"],
+  "data": ["PostgreSQL", "MySQL", "MongoDB", "Redis"],
+  "frontend": ["Angular", "JavaScript"],
+  "cloud": ["AWS", "Docker", "Linux", "CI/CD"]
+{{ '}' }}</pre>
+
+          <div class="terminal-current">
+            <span>current</span>
+            <div class="terminal-command">
+              <b>➜</b>
+              <em>~</em>
+              <span class="terminal-typing" aria-label="building reliable systems">building reliable systems</span>
+              <span class="cursor" aria-hidden="true">▍</span>
+            </div>
+          </div>
+        </div>
+        <div class="terminal-footer">
+          <span>~/projects/backend</span>
+          <span>UTF-8&nbsp;&nbsp; zsh</span>
+        </div>
+      </div>
+      <div class="availability-badge"><i></i> Available for interesting work</div>
+    </section>
+  </div>
+</div>

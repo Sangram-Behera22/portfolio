@@ -1,0 +1,23 @@
+<div class="app-frame">
+  <app-navbar [isDark]="isDark()" (themeToggle)="toggleTheme()" />
+
+  <main class="app-main">
+    <router-outlet />
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Sangram Behera</span>
+    <span class="footer-path">~/{{ routeLabel }}</span>
+    <div class="footer-links">
+      <a
+        href="https://www.linkedin.com/in/sangram-behera22"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="LinkedIn"
+      >
+        LinkedIn
+      </a>
+      <a href="mailto:mail.sbsangram@gmail.com" aria-label="Email">Email</a>
+    </div>
+  </footer>
+</div>

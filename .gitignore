@@ -22,6 +22,7 @@ pnpm-debug.log*
 .cache/
 .parcel-cache/
 .vite/
+.angular/
 
 # IDE / Editor
 .vscode/

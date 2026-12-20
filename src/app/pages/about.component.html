@@ -1,0 +1,66 @@
+<div class="page-scroll">
+  <div class="page-shell two-column-layout">
+    <section class="about-copy">
+      <span class="eyebrow">// about</span>
+      <h1 class="page-title">About Me</h1>
+      <p class="body-copy">{{ profile.summary }}</p>
+      <p class="body-copy">
+        I work across backend services and frontend applications, with experience spanning API design,
+        database optimization, secure access control, and cloud deployment.
+      </p>
+      <section class="about-contact-card" aria-label="Contact details">
+        <header class="about-contact-header">
+          <span class="card-kicker">Contact details</span>
+          <span class="about-contact-status"><i></i> Open to connect</span>
+        </header>
+
+        <a class="about-contact-row" [href]="'mailto:' + profile.email">
+          <span class="about-contact-icon" aria-hidden="true">@</span>
+          <span class="about-contact-copy">
+            <span>Email</span>
+            <strong>{{ profile.email }}</strong>
+          </span>
+          <span class="about-contact-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <div class="about-contact-row">
+          <span class="about-contact-icon" aria-hidden="true">LOC</span>
+          <span class="about-contact-copy">
+            <span>Location</span>
+            <strong>{{ profile.location }}</strong>
+          </span>
+        </div>
+
+        <a class="about-contact-row" [href]="profile.linkedin" target="_blank" rel="noreferrer">
+          <span class="about-contact-icon linkedin-icon" aria-hidden="true">in</span>
+          <span class="about-contact-copy">
+            <span>LinkedIn</span>
+            <strong>{{ profile.linkedinLabel }}</strong>
+          </span>
+          <span class="about-contact-arrow" aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </section>
+
+    <aside class="profile-panel">
+      <div class="panel-label"><span class="code-mark">&lt;/&gt;</span> Profile</div>
+      <h2 class="panel-title">Core strengths</h2>
+      <div class="focus-list">
+        <span>Node.js &amp; TypeScript</span>
+        <span>REST API development</span>
+        <span>Database design</span>
+        <span>AWS &amp; DevOps</span>
+        <span>Authentication &amp; RBAC</span>
+        <span>Angular frontend</span>
+      </div>
+      <div class="stat-grid">
+        @for (item of highlights; track item.label) {
+          <div class="stat-card">
+            <strong>{{ item.value }}</strong>
+            <span>{{ item.label }}</span>
+          </div>
+        }
+      </div>
+    </aside>
+  </div>
+</div>

@@ -1,0 +1,29 @@
+<div class="page-scroll">
+  <div class="page-shell">
+    <header class="page-heading">
+      <span class="eyebrow">// projects</span>
+      <h1 class="page-title">Selected work</h1>
+      <p class="page-intro">Products and platforms built with cross-functional teams.</p>
+    </header>
+
+    <div class="project-list">
+      @for (project of projects; track project.name; let index = $index) {
+        <article class="content-card project-card">
+          <header class="project-heading">
+            <div class="project-number">0{{ index + 1 }}</div>
+            <div class="project-title-group">
+              <h2>{{ project.name }}</h2>
+              <p>{{ project.subtitle }}</p>
+            </div>
+            <span class="period-tag">{{ project.duration }}</span>
+          </header>
+          <ul class="detail-list">
+            @for (point of project.points; track point) {
+              <li>{{ point }}</li>
+            }
+          </ul>
+        </article>
+      }
+    </div>
+  </div>
+</div>

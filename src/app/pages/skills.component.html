@@ -1,0 +1,22 @@
+<div class="page-scroll">
+  <div class="page-shell">
+    <header class="page-heading">
+      <span class="eyebrow">// skills</span>
+      <h1 class="page-title">Technical Toolkit</h1>
+      <p class="page-intro">Technologies and tools from my professional experience.</p>
+    </header>
+
+    <div class="skill-grid">
+      @for (group of skillGroups; track group.title) {
+        <article class="content-card skill-card">
+          <span class="card-kicker">{{ group.title }}</span>
+          <div class="chip-list">
+            @for (skill of group.skills; track skill) {
+              <span class="skill-chip">{{ skill }}</span>
+            }
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</div>
