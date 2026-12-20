@@ -12,7 +12,7 @@ import { profile } from '../resume.data';
 export class HomeComponent {
   readonly profile = profile;
   readonly highlights = [
-    { icon: '<>', label: 'Full Stack' },
+    { icon: '< >', label: 'Full Stack' },
     { icon: '4+', label: '4+ years' },
     { icon: 'AWS', label: 'AWS + DevOps' },
     { icon: 'DB', label: 'Database design' },
